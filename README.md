@@ -1,15 +1,8 @@
-# BharatIntern_ML
-In this repository I have uploaded the tasks that I have been tasked to do in the Machine Learning internship from Bharat Intern.
+# Bharat Intern: machine learning tasks
 
-TASK : 1
+| Task | Code |
+| --- | --- |
+| Predict house prices with linear regression | [House_price_predictor](https://github.com/Shreyas-sunil/House_price_predictor) |
+| Classify iris flowers by petal and sepal size | [Iris_Flower_classification](https://github.com/Shreyas-sunil/Iris_Flower_classification) |
 
-House Price Prediction :
-
-"Machine Learning model to predict house price using linear regression only Jupyter notebook code.."
-
-
-TASK : 2
-
-Iris Flowers Classification :
-
-"Predict the different species of flowers on the length of there petals and sepals only Jupyter notebook code."
+The zip files hold the versions handed in during the internship (March 2024). The linked repositories are newer and contain corrections.
